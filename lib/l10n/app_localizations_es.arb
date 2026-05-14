@@ -1,0 +1,21 @@
+{
+  "tourism": "Turismo",
+  "weather": "Clima",
+  "nationalSpaceCenter": "National Space Center",
+  "colombiaTourism": "Turismo en Colombia 🇨🇴",
+  "bogotaWeather": "Clima en Bogotá ☁️",
+  "issLocation": "Ubicación de la EEI",
+  "latitude": "Latitud",
+  "longitude": "Longitud",
+  "retry": "Reintentar",
+  "loadingDataError": "Error al cargar los datos.",
+  "addApiKey": "Por favor, añade tu API Key de OpenWeatherMap.",
+  "noWeatherData": "No hay datos de clima disponibles.",
+  "issLocationError": "No se pudo obtener la ubicación de la EEI. Verificando de nuevo...",
+  "gettingData": "Obteniendo datos...",
+  "unknownLocation": "Ubicación desconocida",
+  "unnamed": "Sin nombre",
+  "noDescription": "Sin descripción.",
+  "appExplorer": "App Explorer",
+  "language": "Idioma"
+}

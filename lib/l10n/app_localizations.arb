@@ -1,0 +1,22 @@
+{
+  "@@locale": "en",
+  "tourism": "Tourism",
+  "weather": "Weather",
+  "nationalSpaceCenter": "National Space Center",
+  "colombiaTourism": "Tourism in Colombia 🇨🇴",
+  "bogotaWeather": "Weather in Bogotá ☁️",
+  "issLocation": "ISS Location",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "retry": "Retry",
+  "loadingDataError": "Error loading data.",
+  "addApiKey": "Please, add your OpenWeatherMap API Key.",
+  "noWeatherData": "No weather data available.",
+  "issLocationError": "Could not get ISS location. Retrying...",
+  "gettingData": "Getting data...",
+  "unknownLocation": "Unknown location",
+  "unnamed": "Unnamed",
+  "noDescription": "No description.",
+  "appExplorer": "App Explorer",
+  "language": "Language"
+}
